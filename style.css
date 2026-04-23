@@ -1,0 +1,60 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f0f0f0;
+  padding: 20px;
+}
+
+h2, h3 {
+    display: flex;
+    justify-content: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h3 {
+    padding-bottom: 20px;
+    font-style: italic;
+}
+
+#data {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2px;
+}
+
+.photo-card {
+  cursor: pointer;
+  transition: transform 0.2s, opacity 0.3s;
+}
+
+.photo-card:hover {
+  transform: scale(1.03);
+}
+
+.photo-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-card p {
+  font-size: 13px;
+  color: #333;
+}
+
+/* flash red before deleting */
+.photo-card.deleting {
+  opacity: 0;
+  transform: scale(0.95);
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.photo-card.deleted {
+  visibility: hidden;
+  pointer-events: none;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Photo</title>
+
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background:#f0f0f0;
+  padding:40px;
+  display:flex;
+  justify-content:center;
+}
+
+.container {
+  background:white;
+  padding:30px;
+  border-radius:12px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  width:400px;
+}
+
+input, textarea, button {
+  width:100%;
+  margin-top:15px;
+  padding:12px;
+  font-size:16px;
+}
+
+button {
+  background:#333;
+  color:white;
+  border:none;
+  cursor:pointer;
+}
+
+button:hover {
+  background:#555;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h2>Upload Photo</h2>
+
+  <input type="file" id="imageFile" accept="image/*">
+  <textarea id="caption" placeholder="Write caption..."></textarea>
+  <button onclick="uploadPhoto()">Upload</button>
+
+  <p id="status"></p>
+</div>
+
+<a href="index.html"></a>
+
+<!-- Firebase -->
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-storage.js"></script>
+<script src="firebase.js"></script>
+<script src="upload.js"></script>
+
+</body>
+</html>
